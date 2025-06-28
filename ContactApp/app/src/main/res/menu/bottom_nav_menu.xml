@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_contact_list"
+        android:icon="@drawable/ic_contact_list"
+        android:title="contact list" />
+    <item
+        android:id="@+id/nav_phone"
+        android:icon="@drawable/ic_phone"
+        android:title="phone" />
+    <item
+        android:id="@+id/nav_gmail"
+        android:icon="@drawable/ic_gmail"
+        android:title="gmail" />
+</menu>
